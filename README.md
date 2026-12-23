@@ -1,5 +1,11 @@
 # metro-exodus-vr
 
+> ### ⏸️ Paused (2026-11-04)
+>
+> **There is already a VR mod for Metro Exodus: [MetroExodusVR](https://github.com/RippeR37/MetroExodusVR)** by RippeR37, in public beta. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Metro Exodus** (2019, Enhanced Edition 2021), a flat-to-VR modding project. Started 2026-09-13.
 
 | Folder | What lives here |
