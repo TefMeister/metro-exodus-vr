@@ -37,3 +37,7 @@ distributed in this repository.
 - **RippeR37**, MetroExodusVR: https://github.com/RippeR37/MetroExodusVR
 - **farmerarmor**, MetroExodusVR: https://github.com/farmerarmor/MetroExodusVR
 - **vr.org**, article on RippeR37's mod (2026-11-09): https://vr.org/articles/metro-exodus-vr-mod-ripper37-free-pc-vr-beta-how-to-play-2026
+
+## Sources (2026-12-23)
+
+- **RippeR37**, MetroExodusVR v0.9.4 release notes (link in the 2026-11-14 topic)

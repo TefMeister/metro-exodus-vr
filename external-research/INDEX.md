@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty. NEW: two other people's Metro Exodus VR mods now exist: RippeR37's MetroExodusVR (public beta v0.9.1, 2026-11-09, Standard edition only, whole main campaign with motion controls) and farmerarmor's experimental one (pre-release, quiet since 2026-09-08). Topic filed, watch-list pointer sent to `engine-research/inbox/`.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. Watch row: RippeR37's Metro Exodus VR reached **v0.9.4** (2026-12-13): GOG and experimental Epic, hands and weapons that collide, made-up grips for every grabbable thing, punching, valves and levers by hand, magnified scopes. Pointer left.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty. NEW: two other people's Metro Exodus VR mods now exist: RippeR37's MetroExodusVR (public beta v0.9.1, 2026-11-09, Standard edition only, whole main campaign with motion controls) and farmerarmor's experimental one (pre-release, quiet since 2026-09-08). Topic filed, watch-list pointer sent to `engine-research/inbox/`._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one search found no Metro Exodus VR mod by anyone else. Nothing new._
 
